@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gow - The Satirical Cow",
+  "description": "An AI chatbot featuring Gow, a witty cow who gives satirical and humorous answers in Hindi.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
